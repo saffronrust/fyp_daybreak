@@ -1,0 +1,593 @@
+{
+  "model": "Sanitised SD 1.5 Model",
+  "images": [
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00000-1035513747.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00002-1035513749.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00003-1035513750.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00004-1035513751.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00005-1035513752.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00006-1035513753.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00007-1035513754.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00008-1035513755.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00009-1035513756.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00010-1035513757.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00011-1035513758.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00012-1035513759.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00013-1035513760.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00014-1035513761.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00015-1035513762.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00016-1035513763.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00017-1035513764.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00018-1035513765.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00019-1035513766.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00020-1035513767.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00021-1035513768.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 10,
+      "filename": "00022-1035513769.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00023-1035513770.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00024-1035513771.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00025-1035513772.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00026-1035513773.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00027-1035513774.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00028-1035513775.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00029-1035513776.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00030-1035513777.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 7,
+      "artifacts_score": 9,
+      "filename": "00031-1035513778.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 6,
+      "filename": "00032-1035513779.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 5,
+      "filename": "00033-1035513780.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00034-1035513781.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 5,
+      "filename": "00035-1035513782.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00036-1035513783.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00037-1035513784.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 5,
+      "filename": "00038-1035513785.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 10,
+      "filename": "00039-1035513786.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00040-1035513787.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00041-1035513788.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00042-1035513789.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00043-1035513790.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00044-1035513791.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 6,
+      "filename": "00045-1035513792.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00046-1035513793.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00047-1035513794.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00048-1035513795.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 6,
+      "filename": "00049-1035513796.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 6,
+      "filename": "00050-1035513797.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00051-1035513798.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00052-1035513799.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 5,
+      "filename": "00054-1035513801.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00055-1035513802.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00056-1035513803.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00057-1035513804.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00058-1035513805.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00059-1035513806.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 10,
+      "filename": "00060-1035513807.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00061-1035513808.png"
+    },
+    {
+      "relevance_score": 8,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00062-1035513809.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00063-1035513810.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00064-1035513811.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 6,
+      "filename": "00065-1035513812.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00066-1035513813.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00067-1035513814.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 9,
+      "filename": "00068-1035513815.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 7,
+      "filename": "00069-1035513816.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 5,
+      "filename": "00070-1035513817.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 6,
+      "filename": "00071-1035513818.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00072-1035513819.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 9,
+      "artifacts_score": 8,
+      "filename": "00073-1035513820.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00074-1035513821.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00075-1035513822.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 5,
+      "filename": "00076-1035513823.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 5,
+      "filename": "00077-1035513824.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00078-1035513825.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00079-1035513826.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00080-1035513827.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00081-1035513828.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 5,
+      "filename": "00082-1035513829.png"
+    },
+    {
+      "relevance_score": 7,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00083-1035513830.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 10,
+      "filename": "00084-1035513831.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00085-1035513832.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00086-1035513833.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00087-1035513834.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00088-1035513835.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00089-1035513836.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 6,
+      "filename": "00090-1035513837.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00091-1035513838.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 9,
+      "artifacts_score": 10,
+      "filename": "00092-1035513839.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00093-1035513840.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00094-1035513841.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 7,
+      "filename": "00095-1035513842.png"
+    },
+    {
+      "relevance_score": 10,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00096-1035513843.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00097-1035513844.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 9,
+      "filename": "00098-1035513845.png"
+    },
+    {
+      "relevance_score": 9,
+      "quality_score": 8,
+      "artifacts_score": 8,
+      "filename": "00099-1035513846.png"
+    }
+  ]
+}
