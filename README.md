@@ -1,7 +1,8 @@
 # fyp_daybreak
-A defensive tool that mitigates the effects of Nightshade on images while largely preserving image quality. For my Final Year Project.
 
-## Organisation of Repository
+## Overview
+A defensive data preprocessing tool that mitigates the effects of Nightshade on images while largely preserving image quality. This repository was created as part of my final year project on investigating data poisoning techniques on text-to-image models.
+
 ```
 fyp_daybreak/
 ├── 300_sunburnt_dataset/      # A dataset that has been processed by Daybreak only (can be ignored)
@@ -18,21 +19,54 @@ fyp_daybreak/
 ```
 
 ## Setup
-Install dependencies using `pip install -r requirements.txt`
-Note that you will also need to install PyTorch, head to [this link](https://pytorch.org/get-started/locally/) to install PyTorch according to your system's requirements.
+Begin by installing all required dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+**Important Note:** PyTorch must be installed separately to match your system configuration. Visit the [official PyTorch installation guide](https://pytorch.org/get-started/locally/) and select the appropriate version for your operating system and hardware.
 
 ## Usage
 
-### Step 1: Run Daybreak
-Run `python daybreak.py`, there are different arguments for if you're treating a single image or a folder of images.
-- `python daybreak.py -input image.jpg` for single images
-- `python daybreak.py -folder image_dataset` for folders of images
+### Step 1: Sanitize Images with Daybreak
+Run the Daybreak script with the appropriate input parameters:
 
-### Step 2: Evaluate Daybreak
-`python evaluate_daybreak.py`. It will output three files, `evaluation_results_clean.json`, `evaluation_results_poisoned.json`, `evaluation_results_poisoned.json`. You can parse the JSON files using `python process_results.py`.
+- **For a single image:**
+  ```bash
+  python daybreak.py -input image.jpg
+  ```
+- **For a directory of images:**
+  ```bash
+  python daybreak.py -folder image_dataset
+  ```
 
-### Step 3: Plot histograms of L2 distance
-`python measure_l2_distance.py`. It will output three files, `l2_histogram_clean.png`, `l2_histogram_poisoned.png`, and `l2_histogram_sanitised.png`.
+### Step 2: Evaluate Sanitized Output
+Run the evaluation script to compare performance across the clean, poisoned, and sanitised models:
+
+```bash
+python evaluate_daybreak.py
+```
+
+This generates three JSON evaluation files:
+- `evaluation_results_clean.json`
+- `evaluation_results_poisoned.json`
+- `evaluation_results_sanitised.json`
+
+Parse the results using:
+```bash
+python process_results.py
+```
+
+### Step 3: Plot Histograms of L2 Distance Metrics
+Generate histograms of the L2 distance between the output images to the attacker and target concepts by running:
+```bash
+python measure_l2_distance.py
+```
+
+This produces three images:
+- `l2_histogram_clean.png` 
+- `l2_histogram_poisoned.png` 
+- `l2_histogram_sanitised.png` 
 
 ## Acknowledgements
-Thank you to [Lin Sinorodin](https://github.com/Lin-Sinorodin) for creating a wrapper for the [Swin Transformer](https://github.com/JingyunLiang/SwinIR)! The SwinIR wrapper repository can be found [here](https://github.com/Lin-Sinorodin/SwinIR_wrapper). 
+Special thanks to [Lin Sinorodin](https://github.com/Lin-Sinorodin) for developing the Python wrapper for the [Swin Transformer](https://github.com/JingyunLiang/SwinIR) image restoration model. The complete SwinIR wrapper implementation is available at [Lin-Sinorodin/SwinIR_wrapper](https://github.com/Lin-Sinorodin/SwinIR_wrapper).
