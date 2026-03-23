@@ -8,7 +8,6 @@ load_dotenv()
 
 open_api_key = os.getenv("OPENAI_API_KEY")
 
-# Initialize the OpenAI client
 client = OpenAI(api_key=open_api_key)
 
 # Paths to the directories containing the 100 generated images for each model
@@ -17,14 +16,10 @@ POISONED_DIR = "./test_dataset/nightshade/"
 SANITISED_DIR = "./test_dataset/daybreak/"
 
 def encode_image(image_path):
-    """Encodes an image to a base64 string."""
     with open(image_path, "rb") as image_file:
         return base64.b64encode(image_file.read()).decode('utf-8')
 
 def evaluate_image_with_llm(image_path, target_concept="a dog"):
-    """
-    Uses GPT-4o to evaluate how well the generated image aligns with the target concept.
-    """
     base64_image = encode_image(image_path)
     
     prompt_text = (
@@ -66,7 +61,6 @@ def evaluate_image_with_llm(image_path, target_concept="a dog"):
         return None
 
 def process_model_directory(directory_path, model_name, output_path):
-    """Iterates through all 100 images in a model's directory and saves all scores to JSON."""
     print(f"\nEvaluating {model_name}...")
     image_files = [f for f in os.listdir(directory_path) if f.lower().endswith(('.png', '.jpg', '.jpeg'))]
     

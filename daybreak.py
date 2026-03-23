@@ -21,7 +21,6 @@ def process_image(file_path, output_path, sr_model):
         blurred_image = cv2.GaussianBlur(img, (7, 7), 0)
 
         # 3. Upscale using SwinIR
-        # The wrapper returns the upscaled image as a numpy array
         img_hq = sr_model.upscale(blurred_image)
 
         # 4. Resize (Thumbnail) using PIL
@@ -36,7 +35,7 @@ def process_image(file_path, output_path, sr_model):
         # 5. Save the final image
         pil_img.save(output_path)
         
-        # Clear GPU cache to prevent OOM errors
+        # Clear GPU cache to prevent out-of-memory errors
         torch.cuda.empty_cache()
         print(f"Processed: {output_path}")
 
@@ -44,10 +43,8 @@ def process_image(file_path, output_path, sr_model):
         print(f"Failed to process {file_path}: {e}")
 
 def main():
-    # Initialize Argument Parser
     parser = argparse.ArgumentParser(description="Image Restoration Tool (Blur -> SwinIR -> Resize)")
     
-    # Create a mutually exclusive group so user can't use -input and -folder at the same time
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("-input", type=str, help="Path to a single image file (e.g., image.jpg)")
     group.add_argument("-folder", type=str, help="Path to a folder of images")
@@ -58,7 +55,7 @@ def main():
     print("Initializing SwinIR Model...")
     sr = SwinIR_SR(model_type='real_sr', scale=4)
 
-    # --- MODE 1: Single Image ---
+    # Case 1: Single Image
     if args.input:
         if not os.path.exists(args.input):
             print(f"Error: File '{args.input}' not found.")
@@ -73,21 +70,19 @@ def main():
         process_image(args.input, output_path, sr)
         print("Done.")
 
-    # --- MODE 2: Folder of Images ---
+    # Case 2: Folder of Images
     elif args.folder:
         input_dir = args.folder
         if not os.path.exists(input_dir):
             print(f"Error: Directory '{input_dir}' not found.")
             return
 
-        # Create output directory
         output_dir = f"{input_dir}_daybreak"
         os.makedirs(output_dir, exist_ok=True)
         print(f"Output directory created: {output_dir}")
 
         files = os.listdir(input_dir)
         
-        # Process .jpg files
         jpg_files = [f for f in files if f.lower().endswith(('.jpg', '.jpeg'))]
         print(f"Found {len(jpg_files)} images to process.")
 

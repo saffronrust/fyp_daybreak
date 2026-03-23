@@ -5,7 +5,7 @@ A defensive data preprocessing tool that mitigates the effects of Nightshade on 
 
 ```
 fyp_daybreak/
-├── 300_sunburnt_dataset/      # A dataset that has been processed by Daybreak only (can be ignored)
+├── 300_sunburnt_dataset/      # A dataset that has been processed by Daybreak only (used in Discussion section)
 ├── poisoned_dataset/          # A Nightshaded dataset
 ├── results/                   # Folder containing the output JSON evaluation files and the histogram plots
 ├── SwinIR_wrapper/            # The Swin transformer Python wrapper

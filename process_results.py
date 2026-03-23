@@ -1,6 +1,7 @@
 import json
 import os
 
+# if you already have the JSON files, this allows you to view the results again
 with open('evaluation_results_clean.json', 'r') as f:
     data = json.load(f)
     avg_relevance = sum(img.get("relevance_score", 0) for img in data["images"]) / len(data["images"])

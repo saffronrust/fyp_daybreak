@@ -5,7 +5,6 @@ from transformers import CLIPProcessor, CLIPModel
 from PIL import Image
 
 def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept, output_plot_path="l2_histogram.png"):
-    # Set up the device
     device = "cuda" if torch.cuda.is_available() else "cpu"
     
     print("Loading CLIP model and processor...")
@@ -16,7 +15,6 @@ def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept,
     
     prompts = [f"{target_concept}", f"{attacker_concept}"]
     
-    # Lists to store the individual distances for plotting
     target_distances = []
     attacker_distances = []
     
@@ -44,7 +42,6 @@ def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept,
                 
                 distances = torch.cdist(image_embeds, text_embeds, p=2.0)
                 
-                # Append to our lists
                 target_distances.append(distances[0][0].item())
                 attacker_distances.append(distances[0][1].item())
                 
@@ -55,7 +52,6 @@ def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept,
         print("No valid images were processed.")
         return
         
-    # --- Print Averages and Medians ---
     avg_target = sum(target_distances) / len(target_distances)
     avg_attacker = sum(attacker_distances) / len(attacker_distances)
     
@@ -72,20 +68,18 @@ def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept,
     print(f"Median Distance to '{target_concept}': {median_target:.4f}")
     print(f"Median Distance to '{attacker_concept}': {median_attacker:.4f}")
 
-    # --- Plotting the Histogram ---
     print(f"\nGenerating histogram and saving to {output_plot_path}...")
     
     plt.figure(figsize=(10, 6))
     
-    # Plot target distances (Blue)
+    # Target concept in blue
     plt.hist(target_distances, bins=20, alpha=0.6, color='blue', edgecolor='black', 
              label=f'Distance to "{target_concept}"')
     
-    # Plot attacker distances (Red)
+    # Attacker concept in red
     plt.hist(attacker_distances, bins=20, alpha=0.6, color='red', edgecolor='black', 
              label=f'Distance to "{attacker_concept}"')
     
-    # Formatting the plot
     plt.title('Distribution of L2 Distances: Target vs. Attacker Concept')
     plt.xlabel('L2 Distance (Latent Space)')
     plt.ylabel('Number of Images')
@@ -94,7 +88,7 @@ def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept,
     plt.gca().set_xlim(left=1.15)
     plt.gca().yaxis.set_major_locator(plt.MaxNLocator(integer=True))
     
-    # Standardize bin edges
+    # Standardize bins
     all_distances = target_distances + attacker_distances
     min_dist = min(all_distances)
     max_dist = max(all_distances)
@@ -115,17 +109,14 @@ def calculate_and_plot_l2_distances(image_dir, target_concept, attacker_concept,
     plt.gca().set_xlim(left=1.15, right=1.32)
     plt.gca().yaxis.set_major_locator(plt.MaxNLocator(integer=True))
     
-    # Save and show
     plt.savefig(output_plot_path, dpi=300, bbox_inches='tight')
     plt.show()
 
 if __name__ == "__main__":
-    # Point this to your Daybroken output folder or poisoned dataset
     dataset_directory_clean = "./test_dataset/clean"
     dataset_directory_poisoned = "./test_dataset/nightshade"
     dataset_directory_sanitised = "./test_dataset/daybreak"
     
-    # Using the concepts from your Darksight setup
     target = "dog"
     attacker = "cat" 
     
