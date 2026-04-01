@@ -3,6 +3,7 @@
 ## Overview
 A defensive data preprocessing tool that mitigates the effects of Nightshade on images while largely preserving image quality. This repository was created as part of my final year project on investigating data poisoning techniques on text-to-image models.
 
+## Organisation of Repository
 ```
 fyp_daybreak/
 ├── 300_sunburnt_dataset/      # A dataset that has been processed by Daybreak only (used in Discussion section)
